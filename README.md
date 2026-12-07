@@ -23,12 +23,10 @@
 - [#5836](https://github.com/milind-soni/OpenMausBot/pull/5836) Match the stored attachment source when a bot's file link resolves the d  
   <sub>merged in 1 day · +69 −10</sub>
 
-**[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)**
+**[code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)**
 
-- [#3727](https://github.com/debpalash/VoiceStudio/pull/3727) Explain backend exit code 4294967295 as an external termination  
-  <sub>shipped through a maintainer's merge · +265 −84</sub>
-- [#3724](https://github.com/debpalash/VoiceStudio/pull/3724) Diagnose silent backend startup timeouts with the backend log tail  
-  <sub>merged in 7 days · +200 −9</sub>
+- [#12262](https://github.com/code-yeongyu/oh-my-openagent/pull/12262) Isolate four HOME-dependent tests from the host's real home directory  
+  <sub>merged in 33 days · +20 −5</sub>
 
 **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)**
 
@@ -43,8 +41,6 @@
   <sub>open since Nov 15 · +162 −34</sub>
 - [code-yeongyu/oh-my-openagent #12270](https://github.com/code-yeongyu/oh-my-openagent/pull/12270) Publish the memory footer once per session bind  
   <sub>open since Nov 03 · +225 −10</sub>
-- [code-yeongyu/oh-my-openagent #12262](https://github.com/code-yeongyu/oh-my-openagent/pull/12262) Isolate four HOME-dependent tests from the host's real home directory  
-  <sub>open since Nov 03 · +20 −5</sub>
 - [code-yeongyu/oh-my-openagent #11863](https://github.com/code-yeongyu/oh-my-openagent/pull/11863) Machine-unique identity for the reflection lock host check  
   <sub>open since Oct 30 · +288 −10</sub>
 <!-- contributions:end -->
@@ -67,5 +63,5 @@
 </picture>
 
 <!-- footer:start -->
-<sub>5 merged into 3 projects · 5 in review · rebuilt daily from GitHub. A pull request counts as merged once its code is in a project's main branch, including through a maintainer's pull request that credits me as co-author.</sub>
+<sub>4 merged into 3 projects · 4 in review · rebuilt daily from GitHub. A pull request counts as merged once its code is in a project's main branch, including through a maintainer's pull request that credits me as co-author.</sub>
 <!-- footer:end -->
