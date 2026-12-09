@@ -13,8 +13,19 @@
   <img alt="The pull request being worked on right now." src="assets/now-light.svg" width="100%">
 </picture>
 
+<!-- summary:start -->
+**8** pull requests merged into **5** projects, **2** of them with co-author credit · **2** in review
+<!-- summary:end -->
+
 <!-- contributions:start -->
 ### Merged
+
+**[libracoder/kiri](https://github.com/libracoder/kiri)**
+
+- [#496](https://github.com/libracoder/kiri/pull/496) Add NFS client to the guest kernel for type=nfs volumes  
+  <sub>merged in 8 days through [#961](https://github.com/libracoder/kiri/pull/961), with co-author credit · +24 −1</sub>
+- [#484](https://github.com/libracoder/kiri/pull/484) Log the numbers behind a memory kill and attribute it to its operation  
+  <sub>merged in 6 days through [a maintainer's commit](https://github.com/libracoder/kiri/commit/f60e540c23e661b3010e4203c79a6c33d66667f3), with co-author credit · +111 −15</sub>
 
 **[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)**
 
@@ -22,6 +33,13 @@
   <sub>merged in 1 day · +111 −13</sub>
 - [#5836](https://github.com/milind-soni/OpenMausBot/pull/5836) Match the stored attachment source when a bot's file link resolves the d  
   <sub>merged in 1 day · +69 −10</sub>
+
+**[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)**
+
+- [#3727](https://github.com/debpalash/VoiceStudio/pull/3727) Explain backend exit code 4294967295 as an external termination  
+  <sub>shipped through a maintainer's merge · +265 −84</sub>
+- [#3724](https://github.com/debpalash/VoiceStudio/pull/3724) Diagnose silent backend startup timeouts with the backend log tail  
+  <sub>merged in 7 days · +200 −9</sub>
 
 **[code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)**
 
@@ -35,14 +53,10 @@
 
 ### In review
 
-- [AnkurKumarShukla/CareConnect #32](https://github.com/AnkurKumarShukla/CareConnect/pull/32) fix: Add scripts/check-env.sh to verify TESTDBURL is configured  
-  <sub>open since Nov 26 · +10 −0</sub>
 - [vercel-labs/agent-browser #2609](https://github.com/vercel-labs/agent-browser/pull/2609) Keep proxy credentials out of the daemon environment  
   <sub>open since Nov 15 · +162 −34</sub>
 - [code-yeongyu/oh-my-openagent #12270](https://github.com/code-yeongyu/oh-my-openagent/pull/12270) Publish the memory footer once per session bind  
   <sub>open since Nov 03 · +225 −10</sub>
-- [code-yeongyu/oh-my-openagent #11863](https://github.com/code-yeongyu/oh-my-openagent/pull/11863) Machine-unique identity for the reflection lock host check  
-  <sub>open since Oct 30 · +288 −10</sub>
 <!-- contributions:end -->
 
 ### How I work
@@ -63,5 +77,5 @@
 </picture>
 
 <!-- footer:start -->
-<sub>4 merged into 3 projects · 4 in review · rebuilt daily from GitHub. A pull request counts as merged once its code is in a project's main branch, including through a maintainer's pull request that credits me as co-author.</sub>
+<sub>8 merged into 5 projects · 2 in review · rebuilt daily from GitHub. A pull request counts as merged once its code is in a project's main branch, including through a maintainer's pull request that credits me as co-author.</sub>
 <!-- footer:end -->
